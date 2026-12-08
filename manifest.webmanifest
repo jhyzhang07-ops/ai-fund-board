@@ -1,0 +1,1 @@
+{"name": "AI 基金", "short_name": "AI 基金", "start_url": "index.html", "display": "standalone", "background_color": "#0b0b0b", "theme_color": "#191919", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}, {"src": "icon.png", "sizes": "180x180", "type": "image/png"}]}
