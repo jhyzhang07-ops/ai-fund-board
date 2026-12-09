@@ -34,22 +34,7 @@ border-radius:8px;padding:6px 9px;font-size:12px;box-shadow:0 2px 8px rgba(0,0,0
 .list a{display:block;padding:7px 0;border-bottom:1px solid var(--grid)}
 .alert{border:1px solid var(--down);border-left:5px solid var(--down);border-radius:12px;padding:12px 14px;margin:12px 0;background:var(--surface)}
 .alert b{color:var(--down)}.alert pre{white-space:pre-wrap;font-size:12px;color:var(--ink2);margin:8px 0 0;max-height:220px;overflow:auto}
-</style></head><body><div class="wrap"><header><h1>AI 基金</h1><span class='sub'>更新到 2026-12-08 收盘 · 起始 2026-12-07</span></header><nav class="sub"><a href="index.html">总览</a><a href="days.html">每日日记</a><a href="mistakes.html">错题本</a><a href="weekly.html">周报</a></nav><div class='alert'><b>⚠️ 最近一次会议运行失败</b>（2026-12-09 06:01 UTC）<br>下面显示的是上一次成功的结果。已在 GitHub 私有仓库开了一个 Issue 记录错误。<details><summary>错误信息</summary><pre>Traceback (most recent call last):
-  File &quot;/home/runner/work/ai-fund/ai-fund/run_daily.py&quot;, line 292, in &lt;module&gt;
-    main()
-  File &quot;/home/runner/work/ai-fund/ai-fund/run_daily.py&quot;, line 63, in main
-    if os.environ.get(&quot;FUND_FAIL&quot;) == &quot;1&quot;: raise RuntimeError(&quot;提醒测试：故意失败（alerttest 模式），不是真的出错&quot;)
-                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-RuntimeError: 提醒测试：故意失败（alerttest 模式），不是真的出错
-第一次失败，60 秒后从断点续跑
-Traceback (most recent call last):
-  File &quot;/home/runner/work/ai-fund/ai-fund/run_daily.py&quot;, line 292, in &lt;module&gt;
-    main()
-  File &quot;/home/runner/work/ai-fund/ai-fund/run_daily.py&quot;, line 63, in main
-    if os.environ.get(&quot;FUND_FAIL&quot;) == &quot;1&quot;: raise RuntimeError(&quot;提醒测试：故意失败（alerttest 模式），不是真的出错&quot;)
-                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-RuntimeError: 提醒测试：故意失败（alerttest 模式），不是真的出错
-</pre></details></div><div id="stale" class="alert" style="display:none"></div><script>(function(){
+</style></head><body><div class="wrap"><header><h1>AI 基金</h1><span class='sub'>更新到 2026-12-08 收盘 · 起始 2026-12-07</span></header><nav class="sub"><a href="index.html">总览</a><a href="days.html">每日日记</a><a href="mistakes.html">错题本</a><a href="weekly.html">周报</a></nav><div id="stale" class="alert" style="display:none"></div><script>(function(){
 const last=new Date('2026-12-08T12:00:00'),now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));
 let d=new Date(last),n=0;d.setDate(d.getDate()+1);
 while(d<=now){const w=d.getDay();if(w!==0&&w!==6){const done=d.toDateString()!==now.toDateString()||now.getHours()>=17;if(done)n++;}d.setDate(d.getDate()+1);}
