@@ -34,13 +34,13 @@ border-radius:8px;padding:6px 9px;font-size:12px;box-shadow:0 2px 8px rgba(0,0,0
 .list a{display:block;padding:7px 0;border-bottom:1px solid var(--grid)}
 .alert{border:1px solid var(--down);border-left:5px solid var(--down);border-radius:12px;padding:12px 14px;margin:12px 0;background:var(--surface)}
 .alert b{color:var(--down)}.alert pre{white-space:pre-wrap;font-size:12px;color:var(--ink2);margin:8px 0 0;max-height:220px;overflow:auto}
-</style></head><body><div class="wrap"><header><h1>AI 基金</h1><span class='sub'>更新到 2026-12-08 收盘 · 起始 2026-12-07</span></header><nav class="sub"><a href="index.html">总览</a><a href="days.html">每日日记</a><a href="mistakes.html">错题本</a><a href="weekly.html">周报</a></nav><div id="stale" class="alert" style="display:none"></div><script>(function(){
-const last=new Date('2026-12-08T12:00:00'),now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));
+</style></head><body><div class="wrap"><header><h1>AI 基金</h1><span class='sub'>更新到 2026-12-09 收盘 · 起始 2026-12-07</span></header><nav class="sub"><a href="index.html">总览</a><a href="days.html">每日日记</a><a href="mistakes.html">错题本</a><a href="weekly.html">周报</a></nav><div id="stale" class="alert" style="display:none"></div><script>(function(){
+const last=new Date('2026-12-09T12:00:00'),now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));
 let d=new Date(last),n=0;d.setDate(d.getDate()+1);
 while(d<=now){const w=d.getDay();if(w!==0&&w!==6){const done=d.toDateString()!==now.toDateString()||now.getHours()>=17;if(done)n++;}d.setDate(d.getDate()+1);}
 if(n>=2){const e=document.getElementById('stale');e.style.display='block';
-e.innerHTML='<b>⚠️ 已经 '+n+' 个交易日没有更新</b><br>最后一次是 2026-12-08。可能原因：美股休市、GitHub 定时任务被跳过、API 余额用完，或程序出错。账本不会乱，修好后会接着跑。';}
-})();</script><div class='kpis'><div class='kpi'><div class='l'>扣 API 后净值</div><div class='v down'>$9,999</div><div class='s'>收益 -0.01%</div></div><div class='kpi'><div class='l'>SPY 同期</div><div class='v up'>+0.45%</div><div class='s'>对照净值 $10,045</div></div><div class='kpi'><div class='l'>超额（扣 API 后）</div><div class='v down'>-0.46%</div><div class='s'>正数 = 跑赢 SPY</div></div><div class='kpi'><div class='l'>回撤</div><div class='v '>0.00%</div><div class='s'>最高净值 $10,000</div></div><div class='kpi'><div class='l'>累计 API 花费</div><div class='v '>$1.43</div><div class='s'>2 个交易日，日均 $0.71</div></div><div class='kpi'><div class='l'>持仓数</div><div class='v '>0</div><div class='s'>现金 $10,000</div></div></div><div class='card'><h2>净值走势</h2><div class="legend"><span><i class="sw" style="border-color:var(--s1)"></i>基金（扣 API 花费后）</span><span><i class="sw" style="border-color:var(--s2);border-top-style:dashed"></i>SPY 对照（同样 $10,000 买 SPY）</span></div><div class="chart"><svg id="eq" viewBox="0 0 400 220" width="100%" role="img" aria-label="扣API后净值与SPY对照净值走势"><line x1="54" x2="364" y1="196.0" y2="196.0" stroke="var(--grid)"/><text x="48" y="200.0" text-anchor="end" font-size="11" fill="var(--ink2)">$9,969</text><line x1="54" x2="364" y1="149.5" y2="149.5" stroke="var(--grid)"/><text x="48" y="153.5" text-anchor="end" font-size="11" fill="var(--ink2)">$9,995</text><line x1="54" x2="364" y1="103.0" y2="103.0" stroke="var(--grid)"/><text x="48" y="107.0" text-anchor="end" font-size="11" fill="var(--ink2)">$10,022</text><line x1="54" x2="364" y1="56.5" y2="56.5" stroke="var(--grid)"/><text x="48" y="60.5" text-anchor="end" font-size="11" fill="var(--ink2)">$10,048</text><line x1="54" x2="364" y1="10.0" y2="10.0" stroke="var(--grid)"/><text x="48" y="14.0" text-anchor="end" font-size="11" fill="var(--ink2)">$10,075</text><line x1="54" x2="364" y1="140.9" y2="140.9" stroke="var(--axis)" stroke-dasharray="2 3"/><polyline points="54.0,140.9 364.0,62.6" fill="none" stroke="var(--s2)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray='6 4'/><circle cx="54.0" cy="140.9" r="4" fill="var(--s2)" stroke="var(--surface)" stroke-width="2"/><circle cx="364.0" cy="62.6" r="4" fill="var(--s2)" stroke="var(--surface)" stroke-width="2"/><polyline points="54.0,141.9 364.0,143.4" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><circle cx="54.0" cy="141.9" r="4" fill="var(--s1)" stroke="var(--surface)" stroke-width="2"/><circle cx="364.0" cy="143.4" r="4" fill="var(--s1)" stroke="var(--surface)" stroke-width="2"/><text x="372.0" y="147.4" font-size="11" fill="var(--ink)">基金</text><text x="372.0" y="66.6" font-size="11" fill="var(--ink)">SPY</text><text x="54.0" y="214" text-anchor="middle" font-size="11" fill="var(--ink2)">12-07</text><text x="364.0" y="214" text-anchor="middle" font-size="11" fill="var(--ink2)">12-08</text><line id="xh" y1="10" y2="196" stroke="var(--axis)" visibility="hidden"/><rect x="54" y="10" width="310" height="186" fill="transparent" id="hit"/></svg><div class="tip" id="tip"></div></div><script>(function(){const D={"d": ["2026-12-07", "2026-12-08"], "a": [9999.45, 9998.57], "b": [10000.0, 10044.65]},s=document.getElementById('eq'),h=document.getElementById('hit'),
+e.innerHTML='<b>⚠️ 已经 '+n+' 个交易日没有更新</b><br>最后一次是 2026-12-09。可能原因：美股休市、GitHub 定时任务被跳过、API 余额用完，或程序出错。账本不会乱，修好后会接着跑。';}
+})();</script><div class='kpis'><div class='kpi'><div class='l'>扣 API 后净值</div><div class='v down'>$9,997</div><div class='s'>收益 -0.03%</div></div><div class='kpi'><div class='l'>SPY 同期</div><div class='v up'>+0.50%</div><div class='s'>对照净值 $10,050</div></div><div class='kpi'><div class='l'>超额（扣 API 后）</div><div class='v down'>-0.53%</div><div class='s'>正数 = 跑赢 SPY</div></div><div class='kpi'><div class='l'>回撤</div><div class='v '>0.00%</div><div class='s'>最高净值 $10,000</div></div><div class='kpi'><div class='l'>累计 API 花费</div><div class='v '>$2.57</div><div class='s'>3 个交易日，日均 $0.86</div></div><div class='kpi'><div class='l'>持仓数</div><div class='v '>0</div><div class='s'>现金 $10,000</div></div></div><div class='card'><h2>净值走势</h2><div class="legend"><span><i class="sw" style="border-color:var(--s1)"></i>基金（扣 API 花费后）</span><span><i class="sw" style="border-color:var(--s2);border-top-style:dashed"></i>SPY 对照（同样 $10,000 买 SPY）</span></div><div class="chart"><svg id="eq" viewBox="0 0 400 220" width="100%" role="img" aria-label="扣API后净值与SPY对照净值走势"><line x1="54" x2="364" y1="196.0" y2="196.0" stroke="var(--grid)"/><text x="48" y="200.0" text-anchor="end" font-size="11" fill="var(--ink2)">$9,967</text><line x1="54" x2="364" y1="149.5" y2="149.5" stroke="var(--grid)"/><text x="48" y="153.5" text-anchor="end" font-size="11" fill="var(--ink2)">$9,996</text><line x1="54" x2="364" y1="103.0" y2="103.0" stroke="var(--grid)"/><text x="48" y="107.0" text-anchor="end" font-size="11" fill="var(--ink2)">$10,024</text><line x1="54" x2="364" y1="56.5" y2="56.5" stroke="var(--grid)"/><text x="48" y="60.5" text-anchor="end" font-size="11" fill="var(--ink2)">$10,052</text><line x1="54" x2="364" y1="10.0" y2="10.0" stroke="var(--grid)"/><text x="48" y="14.0" text-anchor="end" font-size="11" fill="var(--ink2)">$10,080</text><line x1="54" x2="364" y1="142.2" y2="142.2" stroke="var(--axis)" stroke-dasharray="2 3"/><polyline points="54.0,142.2 209.0,68.5 364.0,59.5" fill="none" stroke="var(--s2)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray='6 4'/><circle cx="54.0" cy="142.2" r="4" fill="var(--s2)" stroke="var(--surface)" stroke-width="2"/><circle cx="209.0" cy="68.5" r="4" fill="var(--s2)" stroke="var(--surface)" stroke-width="2"/><circle cx="364.0" cy="59.5" r="4" fill="var(--s2)" stroke="var(--surface)" stroke-width="2"/><polyline points="54.0,143.1 209.0,144.6 364.0,146.5" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><circle cx="54.0" cy="143.1" r="4" fill="var(--s1)" stroke="var(--surface)" stroke-width="2"/><circle cx="209.0" cy="144.6" r="4" fill="var(--s1)" stroke="var(--surface)" stroke-width="2"/><circle cx="364.0" cy="146.5" r="4" fill="var(--s1)" stroke="var(--surface)" stroke-width="2"/><text x="372.0" y="150.5" font-size="11" fill="var(--ink)">基金</text><text x="372.0" y="63.5" font-size="11" fill="var(--ink)">SPY</text><text x="54.0" y="214" text-anchor="middle" font-size="11" fill="var(--ink2)">12-07</text><text x="209.0" y="214" text-anchor="middle" font-size="11" fill="var(--ink2)">12-08</text><text x="364.0" y="214" text-anchor="middle" font-size="11" fill="var(--ink2)">12-09</text><line id="xh" y1="10" y2="196" stroke="var(--axis)" visibility="hidden"/><rect x="54" y="10" width="310" height="186" fill="transparent" id="hit"/></svg><div class="tip" id="tip"></div></div><script>(function(){const D={"d": ["2026-12-07", "2026-12-08", "2026-12-09"], "a": [9999.45, 9998.57, 9997.43], "b": [10000.0, 10044.65, 10050.06]},s=document.getElementById('eq'),h=document.getElementById('hit'),
 xh=document.getElementById('xh'),tip=document.getElementById('tip'),L=54,W=400,R=36,n=D.d.length;
 function mv(e){const p=s.getBoundingClientRect(),cx=(e.touches?e.touches[0].clientX:e.clientX)-p.left,vx=cx*400/p.width;
 let i=n>1?Math.round((vx-L)/(W-L-R)*(n-1)):0;i=Math.max(0,Math.min(n-1,i));const X=n>1?L+(W-L-R)*i/(n-1):L+(W-L-R)/2;
@@ -50,30 +50,94 @@ tip.innerHTML='<b>'+D.d[i]+'</b><br>基金（扣API） '+f(D.a[i])+'（'+q(D.a[i
 tip.style.display='block';let tx=X*p.width/400+12;if(tx>p.width-190)tx=X*p.width/400-200;tip.style.left=Math.max(0,tx)+'px';tip.style.top='8px';}
 function out(){tip.style.display='none';xh.setAttribute('visibility','hidden');}
 h.addEventListener('mousemove',mv);h.addEventListener('touchstart',mv,{passive:true});h.addEventListener('touchmove',mv,{passive:true});
-h.addEventListener('mouseleave',out);})();</script><details><summary>数据表</summary><div class='tw'><table><tr><th>日期</th><th>基金（扣API）</th><th>收益</th><th>SPY 对照</th><th>SPY 收益</th><th>超额</th></tr><tr><td>2026-12-08</td><td>$9,998.57</td><td class='down'>-0.01%</td><td>$10,044.65</td><td class='up'>+0.45%</td><td class='down'>-0.46%</td></tr><tr><td>2026-12-07</td><td>$9,999.45</td><td class='down'>-0.01%</td><td>$10,000.00</td><td class=''>+0.00%</td><td class='down'>-0.01%</td></tr></table></div></details></div><div class='card'><h2>最新会议（2026-12-08）</h2><h3>终稿</h3><div class='plan'>今天不下单，继续空仓。以下条件单有效期 5 个交易日（到 2026-12-15 的会议为止），到期重新开会评估。每次会后按当天收盘判断，满足条件就下单，次日开盘成交。
+h.addEventListener('mouseleave',out);})();</script><details><summary>数据表</summary><div class='tw'><table><tr><th>日期</th><th>基金（扣API）</th><th>收益</th><th>SPY 对照</th><th>SPY 收益</th><th>超额</th></tr><tr><td>2026-12-09</td><td>$9,997.43</td><td class='down'>-0.03%</td><td>$10,050.06</td><td class='up'>+0.50%</td><td class='down'>-0.53%</td></tr><tr><td>2026-12-08</td><td>$9,998.57</td><td class='down'>-0.01%</td><td>$10,044.65</td><td class='up'>+0.45%</td><td class='down'>-0.46%</td></tr><tr><td>2026-12-07</td><td>$9,999.45</td><td class='down'>-0.01%</td><td>$10,000.00</td><td class=''>+0.00%</td><td class='down'>-0.01%</td></tr></table></div></details></div><div class='card'><h2>最新会议（2026-12-09）</h2><h3>终稿</h3><div class='plan'>今天不下单，继续空仓。
 
-【A：XLV 回踩买入】条件：XLV 收盘在 181.14–182.00 之间，且同一天 SPY 收盘不低于 714.81。目标仓位 10%。止损 = 当天收盘价 - 3.39（1 个 ATR），并且不高于 179.44。成交后的下一次会议按实际成交价复核：止损离成交价不足 0.8 个 ATR、开盘又跌破 181.14 时，判定回踩失败，直接卖出，不硬扛。
+有效到 12-15 会议的条件单只剩一张：
+- **B（看空小仓）**：
+  - 触发：SPY 收盘低于 714.81，并且 SH 收盘比 33.85 高出至少 0.71。
+  - 下单：次日开盘买 SH，目标仓位 5%，止损 33.85。
+  - 作废：SPY 收盘站上 732.84。
+  - 12-10（CPI 当天）触发也直接执行，不等次日确认。
 
-【A2：XLV 突破买入】条件：XLV 收盘站上 185.26，且量比大于 1。目标仓位 5%，止损 180.90（在 181.14 下方）。
+作废的：XLV 的 A 和 A2。
 
-XLV 其他情况：
-- 收盘在 182.00–185.26 之间：不动。
-- 收盘站上 185.26 但量比不大于 1：不动。
-- 收盘跌破 181.14：A 作废。
+不做的：
+- AMGN、XLV 只观察。
+- MA（高位射击之星，KDJ 过热）和 LOW（MACD 死叉）不做。
+- 不追 MU、SOXL 的单日大涨。
+- 不用期权：$300 预算只能买很虚值的合约，胜率低。
 
-【B：SH 对冲】条件：SPY 收盘低于 714.81。目标仓位 5%。止损设在&#x27;SPY 回到 732.84 时 SH 对应的价格&#x27;，以 33.85 为准，止损和失效条件合一。
+12-15 复评时必须回答：
+- 如果到那天 B 仍未触发，要正面回答“继续全现金”还是“建一个基础仓位（如 SPY 或强势板块）”，写明理由，并和 SPY 的累计差距对比。
+- 全现金本身也是一个押注：当前账户落后 SPY 0.51 个百分点。
 
-SPY 其他情况：
-- 收盘在 714.81–732.84 之间：不动。
-- 收盘站上 732.84：B 作废。
+请研究员在 12-15 前补齐：
+- CPI 结果
+- FOMC 官方声明
+- PPI 和零售销售的日期
+- ADBE、Broadcom 财报结果
+- AMGN 的财报和估值</div><h3>风控结果</h3><span class='sub'>无新订单</span><details><summary>对照上一次终稿</summary><div class='plan'>逐条对照 12-08 终稿（有效到 12-15 会议）。今天没有任何条件被触发，也没有订单。
 
-【A 和 B 同一天都满足】SPY 跌破 714.81 的当天，A 不执行，只执行 B，避免在大盘急跌中接 XLV。
+【A：XLV 回踩买入】未触发：XLV 收 183.81，不在 181.14–182.00 区间。今天明确作废，不是悄悄换掉。原因是多空双方都核过：按 A 原文，整个回踩区间的盈亏比只有约 1:1 到 1.2:1，没有优势。
 
-【事件规则】下单前请研究员核实 FOMC 和 CPI 日期。日期查不到，或者落在成交后 1 个交易日内，以上仓位一律减半。
+【A2：XLV 突破买入】未触发：收盘 183.81 低于 185.26，量比 0.8。初稿曾打算沿用并修改，终稿改为作废。原因是要用和 A 一样的标准，算法如下：
+- 止损 181.97（185.26 减 ATR 3.29），目标取 52 周高约 189.7。
+- 盈亏比要达到 1.3:1，成交价必须不高于约 185.33。这只比突破线高 0.07，实际上做不到。
+- 下单系统只按次日开盘价成交，不能设限价，无法控制最高成交价。
+- 如果用原来的止损 180.90，盈亏比更差。
 
-LLY 撤出，CHTR、PANW、REGN 只观察，不用期权。</div><h3>风控结果</h3><span class='sub'>无新订单</span><details><summary>多空辩论裁决</summary><div class='plan'>空头整体更有说服力，最后双方收敛到&#x27;今天不下单、只设条件&#x27;。采纳的论点：(1) LLY 盈亏比约 1:4，1 股就占净值 14%，多头已撤回，LLY 出局。(2) XLV 现价离压力 185.26 只差 0.1%，现价追入不划算。(3) 多头用量化表证明 XLV 在三个区间都跑赢 SPY，而且 ETF 没有财报跳空风险。这条驳倒了空头&#x27;防御板块一样会跌&#x27;的推测，所以 XLV 保留为回踩条件单。(4) 空头指出止损 179.44 离 182 只有约 0.75 个 ATR，太窄；第一目标只看压力 185.26。都采纳。(5) SH 用 SPY 收盘跌破 714.81 作触发，信号清楚，采纳。PANW、REGN、CHTR 双方都同意不追；期权单笔预算 $300 买不起平值合约，不用期权。</div></details><details><summary>回应杠精</summary><div class='plan'>1. 接受。A 的买入区间收窄到 181.14–182.00。按 182 买入算，到 185.26 约 +1.8%；止损约 -1.9%，盈亏比接近 1:1。贴近 181.14 买入时约 1.5:1。再往上的区间不买。
-2. 部分接受。代码只能按次日开盘价成交，不能设&#x27;开盘偏离 ±0.5% 就不成交&#x27;的限价条件，所以这条做不到。改成两步：下单时止损 = 当天收盘 - 1 个 ATR，且不高于 179.44；成交后的下一次会议按实际成交价复核。如果开盘低开、成交价已跌破 181.14，就判定回踩失败，主动卖出。
-3. 接受。SH 的止损改为 33.85，对应 SPY 回到 732.84。买入后如果 SPY 站回压力位，就自动离场，止损和失效条件合一。按 SH 约 34.7 买入算，止损约 -2.4%，约 1.2 个 ATR，和 XLV 的标准一致。
-4. 接受。事件日期查不到，就按&#x27;落在 1 个交易日内&#x27;处理，仓位一律减半。
-5. 部分接受。补上 A2：XLV 收盘站上 185.26 且量比大于 1 时，买 5%，止损 180.90。有效期 5 个交易日也接受。不接受&#x27;现金拖累被忽视&#x27;：落后 SPY 0.46 个百分点，主要是第一天 SPY 的涨幅加上 $0.55 的 API 花费。空头趋势里为了追平基准去强行建仓，正是该避免的事。
-6. 接受。SPY 跌破 714.81 的当天，A 不执行，只执行 B。XLV 的相对强度要在大盘守住支撑时才算验证，大盘破位那天的回踩不算。</div></details><p><a href='d/2026-12-08.html'>看完整会议记录（辩论、简报、复盘）→</a></p></div><div class='card'><h2>持仓</h2><p>空仓</p><p class='sub'>现金 $10,000.00（100.0%）</p><h3>待成交订单</h3><span class='sub'>无</span></div><div class='card'><h2>最近成交</h2><p class='sub'>还没有成交</p></div><div class='card'><h2>API 花费（按角色）</h2><div class='tw'><table><tr><th>角色</th><th>累计花费</th></tr><tr><td>策略师终稿</td><td>$0.29</td></tr><tr><td>研究员</td><td>$0.26</td></tr><tr><td>策略师</td><td>$0.21</td></tr><tr><td>杠精</td><td>$0.17</td></tr><tr><td>多头</td><td>$0.16</td></tr><tr><td>记账员</td><td>$0.13</td></tr><tr><td>空头</td><td>$0.11</td></tr><tr><td>基本面研究员</td><td>$0.05</td></tr><tr><td>新闻宏观研究员</td><td>$0.03</td></tr><tr><td>技术面研究员</td><td>$0.03</td></tr></table></div></div><p class='sub'>虚拟盘，非投资建议。数据每个交易日收盘后自动更新。</p></div></body></html>
+【XLV 其他情况】A 和 A2 都已作废，所以“不动区间”“跌破 181.14 则 A 作废”这几条一起取消。XLV 改为只观察。
+
+【B：SH】未触发：SPY 收 724.75，高于 714.81。沿用，做两处修改：
+1. 名字改为“看空小仓”。账户空仓，没有多头可以对冲。
+2. 仓位维持原来的 5%，不减半。理由见下面的事件规则。
+
+B 不变的部分：
+- 触发：SPY 收盘低于 714.81。
+- 止损：SH 33.85。
+- 失效：SPY 收盘站上 732.84。
+- 保留初稿加的一条：下单前 SH 收盘价要比 33.85 高出至少 1 个 ATR（0.71），否则不下单。
+
+【A 和 B 同日满足】A 和 A2 都已作废，这条失效。
+
+【事件规则】按原文执行。原文只管 FOMC 和 CPI，条件是日期查不到、或落在成交后 1 个交易日内。
+- FOMC：12-09 已开完。日期有第三方网站和 12-07 旧笔记两个来源，说法一致；决议内容没有核实。
+- CPI：BLS 已核实在 12-10 公布。
+- 今天没有触发，所以最早只能在 12-10 收盘触发、12-11 开盘成交。那时两件事都已发生，不在成交后 1 个交易日内。按原文，不再需要减半。
+- 初稿以“FOMC 只有第三方来源”为由减半，是把“结果是否核实”和“日期”混在一起了，已纠正。
+- PPI 和零售销售的日期没查到。原规则不包含这两项，我不偷偷扩大规则，只列为风险，交给研究员核实。
+
+【观察名单】沿用：LLY 撤出；CHTR、PANW、REGN 只观察，不用期权。新增：XLV、AMGN 只观察。</div></details><details><summary>多空辩论裁决</summary><div class='plan'>第二轮双方基本收敛，空头在关键点上更有说服力，杠精又把空头的逻辑推到底。
+
+采纳空头的论点：
+1. A 的盈亏比只有约 1:1，作废。
+2. 185.26 上方还有约 189.7 的 52 周高点，所以“突破后上方没有压力”不成立。按同一标准，A2 也作废。
+3. B 维持触发式进场，不提前买 SH。SPY 的 MACD 柱为正，现在买 SH 是逆着反弹做空。
+
+采纳多头的论点：
+1. 5 日数据显示 XLV 近期更抗跌（XLV -0.0%，SPY -1.9%）。所以 XLV 保留在观察名单，不拉黑。
+2. 现在没有医药持仓，“医药集中”还不存在。
+3. AMGN 在基本面核实之前不挂单。
+
+不采纳的推测：
+- 空头的“资金流向避险”。
+- 多头的“突破后顺势走”。
+- 空头的“CPI 当天放量不可靠”是推测；A2 已作废，这条不再需要。
+
+另外纠正一处算术：空头写的止损“约 182.2”，正确值是 185.26 - 3.29 = 181.97。</div></details><details><summary>回应杠精</summary><div class='plan'>1. **A2 双重标准：接受，A2 作废。**
+   - 你建议“开盘高于 186.0 不成交”，这个数算得不对。在 186.0 成交时，风险 4.03，空间 3.70，盈亏比约 0.92:1。
+   - 要达到 1.3:1，成交价必须不高于约 185.33。
+   - 系统只按开盘价成交，无法设限价。所以选作废。
+2. **仓位太小、没提现金拖累：接受。**
+   - B 按原规则恢复到 5%。
+   - 12-15 复评时必须回答“全现金还是建基础仓位”，已写进计划。
+   - 今天不为了追 SPY 而建仓：CPI 前一天，趋势标签为空头，看不到能说清的优势。
+3. **B 不是对冲：接受，改名为“看空小仓”。**
+4. **CPI 当天的规则不一致：A2 作废后，不一致已经不存在。**
+   - B 在 CPI 当天触发也直接执行，不等次日确认。
+   - 理由：跌破 714.81 是顺着已核实的空头趋势（均线空头排列，SPY 在 MA50 和 MA200 下方）。B 自带明确的止损 33.85 和作废线 732.84，最大亏损约为仓位的 2.5%。
+   - 当初要求 A2 次日确认，是因为 XLV 的 MACD 柱为负，属于逆着动能的突破。两种情况不同。
+5. **A2 确认规则有缺口：随着 A2 作废，一并消除。**
+6. **减半理由写错：接受，并进一步纠正。**
+   - 事件规则原文只看 FOMC 和 CPI 的日期，两者都在最早可能成交的日子（12-11）之前，所以不减半。
+   - PPI 和零售销售不在原规则里，我不悄悄扩大规则，只列为待核实的风险。</div></details><p><a href='d/2026-12-09.html'>看完整会议记录（辩论、简报、复盘）→</a></p></div><div class='card'><h2>持仓</h2><p>空仓</p><p class='sub'>现金 $10,000.00（100.0%）</p><h3>待成交订单</h3><span class='sub'>无</span></div><div class='card'><h2>最近成交</h2><p class='sub'>还没有成交</p></div><div class='card'><h2>API 花费（按角色）</h2><div class='tw'><table><tr><th>角色</th><th>累计花费</th></tr><tr><td>策略师终稿</td><td>$0.55</td></tr><tr><td>策略师</td><td>$0.41</td></tr><tr><td>多头</td><td>$0.36</td></tr><tr><td>杠精</td><td>$0.27</td></tr><tr><td>研究员</td><td>$0.26</td></tr><tr><td>空头</td><td>$0.25</td></tr><tr><td>记账员</td><td>$0.22</td></tr><tr><td>基本面研究员</td><td>$0.12</td></tr><tr><td>新闻宏观研究员</td><td>$0.09</td></tr><tr><td>技术面研究员</td><td>$0.05</td></tr></table></div></div><p class='sub'>虚拟盘，非投资建议。数据每个交易日收盘后自动更新。</p></div></body></html>
